@@ -19,15 +19,12 @@ while (i <= 10) {
 console.log("");
 
 //Bài 3:
-let demNguoc = 10;
-while (demNguoc >= 0) {
-  if (demNguoc > 0) {
-    console.log("Đếm ngược:", demNguoc);
-  } else {
-    console.log("Phóng!");
-  }
-  demNguoc = demNguoc - 1;
-}
+let dem = 10;
+do {
+  console.log("Đếm ngược:", dem);
+  dem--;
+} while (dem >= 0);
+console.log("Phóng!");
 console.log("");
 
 //Bài 4:
@@ -59,12 +56,12 @@ console.log("Dư nợ sau " + soNamCanTinh + "năm là:" + duNo);
 console.log("");
 
 //Bài 6:
-for (let hang = 1; hang <= 5; hang++) {
-  let dong = "";
-  for (let sao = 1; sao <= hang; sao++) {
-    dong += "*";
+for (let m = 1; m <= 5; m++) {
+  let n = "";
+  for (let sao = 1; sao <= m; sao++) {
+    n += "*";
   }
-  console.log(dong);
+  console.log(n);
 }
 console.log("");
 
